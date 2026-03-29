@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+album_images/
+user_uploads/
+testing_data/
+face_embeddings_database.csv
+.env
+*.zip
